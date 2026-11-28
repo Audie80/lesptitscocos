@@ -16,7 +16,7 @@
     "nuxt": "^4.6.4"
   },
   "devDependencies": {
-    "cypress": "^16.3.0",
+    "cypress": "^16.4.0",
     "vuetify": "^4.3.4",
     "vuetify-nuxt-module": "^1.0.0-rc.6"
   }
