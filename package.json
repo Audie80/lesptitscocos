@@ -12,7 +12,7 @@
     "e2e:run": "cypress run"
   },
   "dependencies": {
-    "eslint": "~10.15.0",
+    "eslint": "~10.16.0",
     "nuxt": "^4.7.1"
   },
   "devDependencies": {
